@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>スマホ分太 - 重量選別機</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="app" class="status-waiting">
+        <header>
+            <h1>スマホ分太 V2</h1>
+            <button id="connectBtn">体重計に接続 (Bluefyで開く)</button>
+        </header>
+
+        <main>
+            <div class="display-area">
+                <p class="label">重量</p>
+                <div id="weightDisplay">--.-- <span class="unit">kg</span></div>
+                <p class="debug-info">Raw Data: <span id="rawVal">0</span></p>
+            </div>
+
+            <div class="rank-area">
+                <p class="label">規格 (ランク)</p>
+                <div id="rankDisplay">待機中</div>
+            </div>
+            
+            <div class="info-area">
+                <p>S: 〜50kg | M: 50〜70kg | L: 70kg〜</p>
+            </div>
+
+            <div class="settings-area">
+                <h3>⚠️ 数値が合わない場合の設定</h3>
+                <label>計算モード:</label>
+                <select id="calcMode">
+                    <option value="div100">モードA (標準: ÷100)</option>
+                    <option value="div20">モードB (RENPHO: ÷20)</option>
+                    <option value="div10">モードC (少数1桁: ÷10)</option>
+                    <option value="div1">モードD (そのまま)</option>
+                </select>
+                <br><br>
+                <label>データの読み方:</label>
+                <select id="endianMode">
+                    <option value="big">順方向 (Big Endian)</option>
+                    <option value="little">逆方向 (Little Endian)</option>
+                </select>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

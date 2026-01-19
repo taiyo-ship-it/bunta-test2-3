@@ -1,0 +1,108 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Kaku Gothic ProN", sans-serif;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+#app {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* 上寄せに変更 */
+    align-items: center;
+    color: #333;
+    padding-top: 80px; /* ヘッダー分の余白 */
+    box-sizing: border-box;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.9);
+    padding: 15px 0;
+    z-index: 100;
+    border-bottom: 1px solid #ccc;
+}
+
+h1 {
+    margin: 0 0 10px 0;
+    font-size: 20px;
+}
+
+button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.display-area {
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+
+#weightDisplay {
+    font-size: 70px;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+}
+
+.unit {
+    font-size: 24px;
+}
+
+.debug-info {
+    font-size: 12px;
+    color: #888;
+    margin-top: 5px;
+}
+
+.rank-area {
+    width: 80%;
+    border: 4px solid rgba(0,0,0,0.1);
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.8);
+    margin-bottom: 20px;
+}
+
+#rankDisplay {
+    font-size: 50px;
+    font-weight: bold;
+    color: #000;
+}
+
+.settings-area {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border-top: 1px solid #ddd;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.settings-area h3 {
+    font-size: 16px;
+    margin-top: 0;
+}
+
+select {
+    padding: 8px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* 状態ごとの背景色 */
+.status-waiting { background-color: #f0f0f0; }
+.status-s { background-color: #a3d6ff; }
+.status-m { background-color: #baffc9; }
+.status-l { background-color: #ffb3b3; }
